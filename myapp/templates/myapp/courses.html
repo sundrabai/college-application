@@ -1,0 +1,81 @@
+{% extends 'myapp/base.html' %}
+
+{% block content %}
+
+<h2 class="text-center course-title mb-4 animate__animated animate__fadeIn">
+    Our Courses 🎓
+</h2>
+
+<div class="row text-center">
+
+    <!-- BBM -->
+    <div class="col-md-4 mb-4">
+        <div class="card course-card p-4 shadow">
+            <h4>BBM</h4>
+            <p>Bachelor of Business Management</p>
+            <button class="btn course-btn">Learn More</button>
+        </div>
+    </div>
+
+    <!-- BBA -->
+    <div class="col-md-4 mb-4">
+        <div class="card course-card p-4 shadow">
+            <h4>BBA</h4>
+            <p>Bachelor of Business Administration</p>
+            <button class="btn course-btn">Learn More</button>
+        </div>
+    </div>
+
+    <!-- BCA -->
+    <div class="col-md-4 mb-4">
+        <div class="card course-card p-4 shadow">
+            <h4>BCA</h4>
+            <p>Bachelor of Computer Applications</p>
+            <button class="btn course-btn">Learn More</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- STYLING -->
+<style>
+
+.course-title {
+    font-size: 32px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.course-title:hover {
+    color: #004080;
+}
+
+/* Cards */
+.course-card {
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    background: linear-gradient(135deg, #002147, #004080);
+    color: white;
+}
+
+/* Button */
+.course-btn {
+    background: #ffd700;
+    color: black;
+    border-radius: 25px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.course-btn:hover {
+    background: white;
+    transform: scale(1.1);
+}
+
+</style>
+
+{% endblock %}

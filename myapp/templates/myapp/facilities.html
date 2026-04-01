@@ -1,0 +1,64 @@
+{% extends 'myapp/base.html' %}
+
+{% block content %}
+
+<h2 class="text-center facility-title mb-4 animate__animated animate__fadeIn">
+    Our Facilities 🏫
+</h2>
+
+<div class="row text-center">
+
+    <!-- Library -->
+    <div class="col-md-4 mb-4">
+        <div class="card facility-card p-4 shadow">
+            <h4>📚 Library</h4>
+            <p>Well-stocked library with thousands of books.</p>
+        </div>
+    </div>
+
+    <!-- Labs -->
+    <div class="col-md-4 mb-4">
+        <div class="card facility-card p-4 shadow">
+            <h4>💻 Computer Labs</h4>
+            <p>Modern labs with high-speed systems.</p>
+        </div>
+    </div>
+
+    <!-- Sports -->
+    <div class="col-md-4 mb-4">
+        <div class="card facility-card p-4 shadow">
+            <h4>🏀 Sports</h4>
+            <p>Indoor & outdoor sports facilities available.</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- STYLING -->
+<style>
+
+.facility-title {
+    font-size: 32px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.facility-title:hover {
+    color: #004080;
+}
+
+/* Cards */
+.facility-card {
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.facility-card:hover {
+    transform: translateY(-10px);
+    background: linear-gradient(135deg, #002147, #004080);
+    color: white;
+}
+
+</style>
+
+{% endblock %}

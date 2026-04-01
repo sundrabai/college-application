@@ -1,0 +1,98 @@
+{% extends 'myapp/base.html' %}
+
+{% block content %}
+
+<!-- HERO BOX -->
+<div class="hero-box text-center text-white p-5 rounded shadow animate__animated animate__fadeIn">
+    
+    <h1 class="main-title">Welcome to Our College</h1>
+    <p class="sub-text">Best place to build your future 🚀</p>
+
+    <a href="/courses" class="btn explore-btn mt-3">Explore Courses</a>
+
+</div>
+
+<!-- EXTRA INFO CARDS -->
+<div class="row mt-5 text-center">
+
+    <div class="col-md-4 mb-4">
+        <div class="card info-card p-4 shadow">
+            <h4>🎓 Education</h4>
+            <p>Top quality teaching and guidance.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card info-card p-4 shadow">
+            <h4>💻 Labs</h4>
+            <p>Modern computer and science labs.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card info-card p-4 shadow">
+            <h4>🏆 Placements</h4>
+            <p>Strong placement support for students.</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- STYLING -->
+<style>
+
+.hero-box {
+    background: linear-gradient(135deg, #002147, #004080);
+    transition: 0.4s;
+}
+
+.hero-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.main-title {
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-title:hover {
+    color: #ffd700;
+    transform: scale(1.05);
+}
+
+.sub-text {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Button */
+.explore-btn {
+    background: #ffd700;
+    color: black;
+    border-radius: 25px;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: white;
+    transform: scale(1.1);
+}
+
+/* Cards */
+.info-card {
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.info-card:hover {
+    background: #002147;
+    color: white;
+    transform: translateY(-10px);
+}
+
+</style>
+
+{% endblock %}

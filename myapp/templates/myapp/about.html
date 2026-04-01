@@ -1,0 +1,85 @@
+{% extends 'myapp/base.html' %}
+
+{% block content %}
+
+<!-- ABOUT SECTION -->
+<div class="about-box p-5 rounded shadow text-center animate__animated animate__fadeIn">
+
+    <h2 class="about-title">About Our College</h2>
+    <p class="about-text">
+        We provide high-quality education with modern infrastructure, experienced faculty,
+        and a focus on student success 🚀
+    </p>
+
+</div>
+
+<!-- FEATURES -->
+<div class="row mt-5 text-center">
+
+    <div class="col-md-4 mb-4">
+        <div class="card about-card p-4 shadow">
+            <h4>🎓 Experienced Faculty</h4>
+            <p>Highly qualified teachers guiding students.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card about-card p-4 shadow">
+            <h4>🏫 Modern Campus</h4>
+            <p>Well-equipped classrooms and labs.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card about-card p-4 shadow">
+            <h4>🌟 Student Growth</h4>
+            <p>Focus on overall development and skills.</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- STYLING -->
+<style>
+
+.about-box {
+    background: linear-gradient(135deg, #004080, #002147);
+    color: white;
+    transition: 0.4s;
+}
+
+.about-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.about-title {
+    font-size: 32px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.about-title:hover {
+    color: #ffd700;
+}
+
+.about-text {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Cards */
+.about-card {
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.about-card:hover {
+    background: #002147;
+    color: white;
+    transform: translateY(-10px);
+}
+
+</style>
+
+{% endblock %}

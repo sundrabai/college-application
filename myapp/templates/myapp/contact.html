@@ -1,0 +1,92 @@
+{% extends 'myapp/base.html' %}
+
+{% block content %}
+
+<!-- CONTACT BOX -->
+<div class="contact-box p-5 rounded shadow animate__animated animate__fadeIn">
+
+    <h2 class="text-center contact-title">Contact Us 📞</h2>
+
+    <form class="mt-4">
+
+        <input class="form-control mb-3 input-field" placeholder="Your Name">
+
+        <input class="form-control mb-3 input-field" placeholder="Your Email">
+
+        <textarea class="form-control mb-3 input-field" rows="4" placeholder="Your Message"></textarea>
+
+        <div class="text-center">
+            <button class="btn send-btn">Send Message</button>
+        </div>
+
+    </form>
+
+</div>
+
+<!-- EXTRA INFO -->
+<div class="text-center mt-4 contact-info">
+    <p>📍 Address: Mysuru, Karnataka</p>
+    <p>📧 Email: info@mycollege.com</p>
+    <p>📞 Phone: +91 9876543210</p>
+</div>
+
+<!-- STYLING -->
+<style>
+
+.contact-box {
+    background: linear-gradient(135deg, #002147, #004080);
+    color: white;
+    transition: 0.4s;
+}
+
+.contact-box:hover {
+    transform: scale(1.01);
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.contact-title {
+    font-size: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-title:hover {
+    color: #ffd700;
+}
+
+/* Inputs */
+.input-field {
+    border-radius: 25px;
+    padding: 10px;
+    border: none;
+    transition: 0.3s;
+}
+
+.input-field:focus {
+    box-shadow: 0 0 10px #ffd700;
+    transform: scale(1.02);
+}
+
+/* Button */
+.send-btn {
+    background: #ffd700;
+    color: black;
+    border-radius: 25px;
+    padding: 10px 30px;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background: white;
+    transform: scale(1.1);
+}
+
+/* Info */
+.contact-info p {
+    margin: 5px;
+    font-weight: 500;
+}
+
+</style>
+
+{% endblock %}
